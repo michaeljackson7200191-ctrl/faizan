@@ -1,0 +1,6 @@
+{
+  "name": "Campus Tiffin — Smart Canteen Ordering System",
+  "description": "A real-time college canteen ordering platform with Student ordering, live Staff kitchen queue, Admin menu management, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
